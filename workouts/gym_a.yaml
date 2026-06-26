@@ -1,0 +1,36 @@
+name: Gym A
+
+warmup:
+  lap_button: true
+
+workout:
+
+  - exercise: Goblet Squat
+    sets: 3
+    reps: 8
+    rest: 90
+
+  - exercise: Romanian Deadlift
+    sets: 3
+    reps: 8
+    rest: 90
+
+  - exercise: Bench Press
+    sets: 3
+    reps: 8
+    rest: 90
+
+  - exercise: Seated Cable Row
+    sets: 3
+    reps: 10
+    rest: 75
+
+  - exercise: Standing Calf Raise
+    sets: 3
+    reps: 12
+    rest: 60
+
+  - exercise: Plank
+    sets: 3
+    seconds: 40
+    rest: 45
